@@ -2,4 +2,4 @@ import subprocess
 
 user_input = input("Enter command: ")
 
-subprocess.Popen(user_input, shell=True)
+subprocess.Popen(user_input, shell=False)
